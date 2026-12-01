@@ -1,13 +1,10 @@
-python-dotenv
-spotipy
-google-auth
-requests-oauthlib
-facebook-sdk
-pygame
-pydub
-simpleaudio
-llama-cpp-python
-google-auth-oauthlib>=0.8.0
-colorama
-google-api-python-client
-yt-dlp
+# Kept for people who use pip instead of uv. Source of truth: pyproject.toml
+google-api-python-client>=2.150
+google-auth>=2.35
+google-auth-oauthlib>=1.2
+kokoro-onnx>=0.6.1
+pillow>=10
+python-dotenv>=1.0
+requests>=2.32
+requests-oauthlib>=2.0
+yt-dlp>=2025.1.1

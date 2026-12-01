@@ -1,303 +1,200 @@
-# 🎭 Maze of Me
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="Maze of Me" width="100%"/>
+</p>
 
-> *A deeply personal, narrative-driven psychological game built entirely in Python, harnessing user data, emotion, and advanced AI-driven NPC interactions.*
+<h3 align="center">A psychological horror game built from your own data.</h3>
+
+<p align="center">
+  It reads your songs, your searches, your games and the hours you keep, then builds a maze out of them.<br/>
+  A local AI writes one story just for you. Nothing leaves your computer.
+</p>
+
+<p align="center">
+  <a href="https://github.com/bakill3/maze-of-me/actions/workflows/ci.yml"><img src="https://github.com/bakill3/maze-of-me/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <img src="https://img.shields.io/badge/tests-192%20passing-3fb950" alt="192 tests"/>
+  <img src="https://img.shields.io/badge/Godot-4.7-478cbf?logo=godotengine&logoColor=white" alt="Godot 4.7"/>
+  <img src="https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white" alt="Python 3.12"/>
+  <img src="https://img.shields.io/badge/AI-100%25%20local%20(Ollama)-000000?logo=ollama&logoColor=white" alt="Local AI"/>
+  <img src="https://img.shields.io/badge/telemetry-none-8250df" alt="No telemetry"/>
+</p>
+
+<p align="center">
+  <img src="docs/media/trailer.gif" alt="Maze of Me trailer" width="720"/>
+  <br/>
+  <sub>Recorded in <a href="#try-it-in-demo-mode">demo mode</a> as Alex, a fictional person. Nobody's real data appears anywhere in this README.</sub>
+</p>
+
+<p align="center">
+  <a href="#try-it-in-demo-mode"><b>Try it</b></a> ·
+  <a href="#the-scenes"><b>The scenes</b></a> ·
+  <a href="#under-the-hood"><b>Under the hood</b></a> ·
+  <a href="docs/ARCHITECTURE.md"><b>Architecture</b></a> ·
+  <a href="docs/PRIVACY.md"><b>Privacy</b></a>
+</p>
 
 ---
 
-## Game Video Showcase
+## What it does
 
-[Watch the demo video](https://github.com/user-attachments/assets/d4413b68-8fca-4a8d-96b0-7f5cc9a4f602)
+Before you step inside, a terminal reads your life back to you: how many contacts, how many hours in which game, how many searches after midnight, the hour you're most often awake. Then the maze opens, and it's made of you.
 
----
+- **Every room is about something real.** A clock stuck at your busiest hour online. An arcade cabinet counting your actual hours in your most played game. An artist you stopped listening to, playing from another room, quieter every year.
+- **The walls know things.** Your searches are scratched into them, some visible only when your lantern gets close. Records are labelled with your songs; screens show your sites.
+- **Three figures live there**: the Child, the Archivist and the Shadow. Each has a voice, a secret and a few of your facts. They remember how you treat them. Kindness warms the rooms, and someone who trusts you sends their light along. Cruelty makes everything colder.
+- **The dark whispers.** When your lantern runs low, a voice reads your own searches back to you from the far corner, and the Shadow comes looking.
+- **It never lies about you.** Every fact comes from your data, in code; the AI only gives it a voice. And it's never cruel: real people are only spoken of kindly, and if what you write suggests you're really struggling, the whole journey turns gentle.
 
-## 🌟 Recognition & Community Feedback
+Every journey is different. It ends in one of six named endings, the Journal keeps track of them, and the next journey remembers the last one.
 
-Maze of Me has sparked strong community interest:
+## The scenes
 
-- 🏆 **Praised by Meta for Developers** on Reddit  
-  > *"Our only feedback here is how amazing this sounds 💙 Please keep us updated on your progress u/bakill717!"*  
-
-- 🌍 Featured across multiple Reddit communities, including **r/Python**, **r/MachineLearning**, **r/gamedev** reaching over **50,000+ views** in 7 days.
+Each scene appears only if your data supports it. Nothing is invented.
 
 <table>
   <tr>
-    <td><img src="docs/meta_1.jpeg" alt="Meta for Developers Feedback" width="400"/></td>
-    <td><img src="docs/meta_2.jpeg" alt="Meta for Developers Profile" width="400"/></td>
+    <td width="50%"><img src="docs/media/scene_desktop.gif" alt="The Desktop"/></td>
+    <td width="50%"><img src="docs/media/scene_search_bar.gif" alt="The Search Bar"/></td>
+  </tr>
+  <tr>
+    <td><b>The Desktop.</b> A fake copy of your computer, with your sites as icons and your user name on the taskbar. Windows open by themselves and type your searches. Close them, and they come back faster.</td>
+    <td><b>The Search Bar.</b> Type anything. It autocompletes with your real searches, the night ones first. On the second try it starts typing by itself.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/media/scene_clock.gif" alt="03:00"/></td>
+    <td><img src="docs/media/scene_playlist.gif" alt="The Playlist Corridor"/></td>
+  </tr>
+  <tr>
+    <td><b>02:00.</b> Every clock counts to the hour you're most often awake. Then the lights die, the candles stop helping, and the Shadow hunts you to your memory in the far corner.</td>
+    <td><b>The Playlist Corridor.</b> Doors labelled with your songs, each whispering its title as you pass. Open the one that followed you most this month. The artist you stopped playing has a door too. It's locked.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/media/arcade.jpg" alt="Hours"/></td>
+    <td><img src="docs/media/mirror.jpg" alt="The Mirror"/></td>
+  </tr>
+  <tr>
+    <td><b>412 Hours.</b> A shooting round inside an arcade cabinet running your most played game. The score is counted in hours, and it jumps to your real number. Then the Shadow asks: "Was it worth it?"</td>
+    <td><b>The Mirror.</b> At the heart of the maze, your own face wavers, and everything you told the door and the three figures comes back to you. Then you choose what to leave behind.</td>
   </tr>
 </table>
 
----
+There's also **the Door of Names** (your contacts, carved and whispered one by one), **the Chase** (the last gate takes seven seconds to open, and the Shadow doesn't wait), and at the very end, **credits that star your own life**.
 
-## 📖 Overview
+<p align="center"><img src="docs/media/scenes_grid.jpg" alt="Scenes" width="100%"/></p>
 
-**Maze of Me** is a command-line psychological adventure where your digital self is the foundation for a unique, emotional narrative. The game adapts to your profile, calendar, moods, and social connections, creating a different journey every session. Navigate a procedurally generated text maze, meet AI figures who remember your feelings and contacts, and discover how your online presence shapes your subconscious world.
+## Under the hood
 
-OAuth logins (Spotify, Google, with Facebook & Instagram coming soon) bring in real data to create an interactive and personal experience.
+Two programs on one computer: a **Godot 4** game and a **Python brain** that reads your data and runs a **local LLM through Ollama** and **Kokoro TTS** voices. The full write-up is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). A few of the parts I'm proudest of:
 
----
+| | |
+|---|---|
+| **Streaming dialogue with voices** | Replies stream from the model, get cut into sentences, pass a quality gate, and are voiced one by one while the game types them over the audio. The first spoken sentence arrives in about a second. |
+| **A priority scheduler for one GPU** | Anything the player waits for runs first; background work (pre-voicing, drafting the ending) yields and aborts mid-stream. The first reply went from 27.5 s to 0.84 s, and the ending from 59 s to instant. |
+| **The fact book** | Every true fact becomes a room sentence, a wall scrawl, a whisper and an object label, and is spread over the maze without repeats. The AI's text is rejected if it doesn't name its room's fact, which stops the vague "your silence" filler small models love. |
+| **An emotional-safety layer in code** | Distress detection, real-people protection, and tender topics kept out of scares. It runs before and after the model, so it doesn't depend on the model behaving. |
+| **A quality gate** | Assistant-speak, stock phrases, stutters, repeats and anything unkind about a real person are dropped before you see them. If nothing survives, the character falls back to hand-written lines in their own voice. |
+| **Light and silhouette, in shaders** | No tile art. The floor, monoliths, glowing objects, the Shadow's smoke, lantern-only writing (a light mask candles can't reach), and a one-pass post chain: per-mood grading, grain, aberration as the Shadow nears, a cold dread shift. Everything scales with the Low, Medium and High settings. |
+| **Sound that adapts** | Your songs play muffled, "as remembered", until the heart. A pulse rises as your light fails and a tremble as the Shadow closes in; flames, voices and the Shadow are positional. Every sound effect is synthesized by a script. |
+| **Tests that walk the maze** | 192 tests: a fake LLM, a guard that fails the run if a real save is touched, and a headless Godot test that walks through every door by holding keys, in five variants (kind, cruel, Story mode, gentle...). |
 
-## 🧩 Game Concept and Structure
+## Try it in demo mode
 
-Players awake in a mysterious maze. The story and rooms reference your real-world data, events, moods, and contacts, integrating your digital and emotional life into an interactive psychological narrative:
+Play as **Alex**, a fictional person. You don't need Google, Spotify or anything of yours.
 
-- **Act 1: Awakening**  
-  Bright rooms and supportive AI figures welcome you. Upbeat music, selected from your top Spotify tracks and YouTube history, enhances the mood.
+1. Install [uv](https://docs.astral.sh/uv/), [Godot 4.7+](https://godotengine.org/download) and, for the AI-written story, [Ollama](https://ollama.com). Without Ollama the game falls back to hand-written text.
+2. Get the code:
+   ```bash
+   git clone https://github.com/bakill3/maze-of-me.git
+   cd maze-of-me
+   uv sync
+   ```
+3. Start it in demo mode:
+   ```powershell
+   # Windows (PowerShell)
+   $env:MAZE_DEMO=1; & "C:\path\to\Godot.exe" --path godot
+   ```
+   ```bash
+   # macOS / Linux
+   MAZE_DEMO=1 godot --path godot
+   ```
 
-- **Act 2: Whispers**  
-  Rooms and AI figures reference real calendar events, friends, or memories. NPCs become more challenging, sometimes asking about people in your contacts or your recent mood.
+The game starts its Python brain by itself. On first launch, a setup screen offers to download the right model for your graphics card and the voices (about 350 MB), with progress bars. Demo mode keeps everything in `demo/home/` and runs on its own port, so it never touches a real profile.
 
-- **Act 3: Collapse and Reflection**  
-  The maze responds to your feedback, looping through memories and feelings until you reach deeper self-understanding or choose to start over.
+<details>
+<summary><b>Play with your own data</b></summary>
 
----
+<br/>
 
-## 🔑 Features
+Copy `.env.example` to `.env`, then connect what you like. Everything is optional, and every source can be switched off in-game (Settings → AI and data → Your data).
 
-### ✅ Automated User Data Collection
-- **Google OAuth**  
-  - Fetches: profile info, calendar events, YouTube watch history, **contacts (names, emails, birthdays), Gmail subjects (last 5), Google Tasks (top 10), and recently watched YouTube channels.**
-  - All data is merged into your game profile and used for richer room/NPC generation.
-- **Spotify OAuth**  
-  - Collects: your top tracks, audio features (valence, energy), **top artists, favorite genres, liked tracks, and playlists.** All data is mapped to in-game moods and events for music and narrative context.
+- **Spotify**: create an app in the [Spotify dashboard](https://developer.spotify.com/dashboard) with the redirect URI `http://127.0.0.1:8888/spotify_callback`, and put the client ID and secret in `.env`. While the app is in development mode, add each player under **User Management**.
+- **Google**: in the [Google Cloud Console](https://console.cloud.google.com/):
+  1. Enable the Calendar, YouTube Data, People and Tasks APIs.
+  2. Create an OAuth client with the redirect URI `http://127.0.0.1:8888/`.
+  3. Save its JSON as `google_client_secret.json` in the project folder.
+  4. Add each player as a test user under **Google Auth Platform → Audience**.
+- **Browser history**: set `BROWSER_HISTORY=true` (Chrome, Edge, Brave and Firefox, read locally and filtered).
+- **Steam** is read by default (`LOCAL_GAMES`).
+- **Your songs** need [ffmpeg](https://ffmpeg.org/) on your PATH.
 
-### ✅ Emotion-Aware AI Gameplay
-- **Procedural Maze & Room Generation**
-  - Rooms are now generated using a much wider set of hooks: your calendar events, YouTube activity, contacts, Gmail, playlists, genres, and more.
-  - **NPCs and room descriptions may reference your favorite artists, email subjects, playlists, and tasks.**
-  - Room hooks and NPC context are more diverse, allowing each playthrough to be completely unique and personal.
-- **Music as Mood**  
-  - Each room's emotion is matched to your music using valence and energy from Spotify data.
-  - Audio is preloaded using `yt-dlp` for instant playback and played with `pygame`.
-  - Previous room's audio files are deleted automatically for optimal performance and minimal disk usage.
-- **Advanced AI NPCs & Memory**
-  - **NPCs now have “memory”**: they can recall your previous emotions, feedback, and even mention earlier NPC exchanges, moods, or player choices.
-  - **Dialogue is now more deeply personalized**—NPCs may reference your recent moods (“I remember you were angry earlier…”), calendar events, contacts, or even subject lines from your recent emails.
-  - **Dialogue choices and emotional feedback** influence subsequent AI responses, not just in the current room, but also across your whole session.
-- **Inspect, Use, and Interact with Room Items**
-  - You can now inspect or “use” furniture in each room for additional AI/NPC context, which may reference your personal data or prior actions.
-  - Interactions are richer, sometimes involving a “mini-game” or riddle based on your current mood or room context.
-- **Persistent Save/Load Sessions**
-  - The game now supports saving and continuing your journey later, preserving your room history, moods, and all NPC memory.
-  - Stats and mood breakdowns are available at any time to track your psychological journey.
-- **Robust Data & Performance**
-  - Previous room audio files are deleted on transition for disk and performance optimization.
-  - All major Google and Spotify data fields are now loaded, cached, and referenced in both gameplay and AI logic.
-- **AI Loading Spinner**
-  - Whenever the AI NPC is generating a response, a live spinner keeps the interface responsive.
+Then run the game without `MAZE_DEMO`. It opens your browser once to log in, and before the first journey it shows you exactly what it will know.
 
-### ✅ Enhanced CLI User Experience
-- Modern CLI with color, typewriter effect, clear menus, and easy navigation.
-- Help menu, graceful exits, and robust error handling.
-- Detailed logging of all interactions for transparency and debugging.
+</details>
 
----
+<details>
+<summary><b>Controls</b></summary>
 
-## 🛠️ Tech Stack
+<br/>
 
-- **Programming Language**: Python 3.13.3
-- **CLI Engine**: Custom-built (input, print, color, spinner, typewriter)
-- **OAuth Libraries**: `spotipy`, `google-auth`, `requests-oauthlib`
-- **Audio Playback**: `pygame`, `yt-dlp`
-- **AI Integration**: Local LLM with `llama-cpp-python` (Phi-3, LLaMA, Mistral), Ollama, or LM Studio
-- **Data Storage**: JSON files
-- **Utilities**: Helpers for parsing, data, and OS/platform detection
-- **Cross-Platform**: Runs on Windows, Linux, and macOS
+| Key (controller) | Action |
+|---|---|
+| WASD / arrows (left stick, d-pad) | Walk |
+| E or Space (A) | Talk, pick up, wake a flame, open a door, answer |
+| Type, then Enter | Speak to a character |
+| 1–4 or click | Answer a lock (ordering locks: choose in order; choose again to take back) |
+| Esc (B / Start) | Step out of a conversation or scene, or pause (then Q for the title screen) |
 
----
+Keys can be rebound in Settings → Controls. Settings also cover volumes, text size, colorblind colours, graphics quality, screen shake, flashes, controller rumble and Story mode (the Shadow can't catch you).
 
-## 🧠 System Architecture Diagram
+</details>
 
-```mermaid
-graph TD
-  subgraph OAuth["🔐 OAuth Providers"]
-    Spotify[Spotify OAuth]
-    Google[Google OAuth]
-    Facebook[Facebook OAuth planned]
-    Instagram[Instagram OAuth planned]
-  end
+## Privacy
 
-  subgraph Profile["🧍 User Profile"]
-    Contacts[Google Contacts]
-    Gmail[Gmail Subjects]
-    Tasks[Google Tasks]
-    Playlists[Spotify Playlists]
-    Genres[Spotify Genres]
-    TopArtist[Spotify Top Artist]
-    Liked[Spotify Liked Tracks]
-    YTChannels[YouTube Channels]
-    SpotifyData[Spotify Top Tracks + Features]
-    GoogleCal[Google Calendar Events]
-    YouTube[YouTube Watch History]
-    Email[Google Profile Info]
-  end
+Everything runs locally: the AI, the voices and every file the game writes. There's no telemetry and no account. Browser history keeps domains only, never full URLs, and anything about health, grief, money, religion, sexuality or legal matters is filtered out before it's stored. **Forget everything** in Settings deletes it all. The details are in [docs/PRIVACY.md](docs/PRIVACY.md).
 
-  subgraph CLI["🖥️ Maze CLI"]
-    Start[Start Maze]
-    Move[Choose Direction]
-    Talk[Talk to NPC]
-    Inspect[Inspect Room/Furniture]
-    Log[Interaction Log & Emotion History]
-    UX[CLI Help, Typewriter FX, Spinner, Exit]
-    Stats[Stats & Mood Breakdown]
-    SaveLoad[Save/Load Game State]
-    MiniGame[Mini-game Events]
-  end
-
-  subgraph LLM["🧠 Local AI"]
-    PromptGen[Build Prompt: Contacts, Emotions, Events, Tasks, Music]
-    RoomGen[Room Description]
-    NPCGen[NPC Dialogue + Memory + Data Hooks]
-  end
-
-  subgraph Audio["🔊 Audio Engine"]
-    MoodDetect[Analyze Spotify Valence/Energy]
-    TrackPlay[Play YouTube Audio via yt-dlp]
-    Cache[Preload & Cleanup Tracks]
-  end
-
-  subgraph Future["🚧 Planned Features"]
-    FBData[Facebook Data]
-    IGData[Instagram Data]
-    NPCFriends[NPCs from Real People]
-    WebUI[Web-based GUI optional]
-  end
-
-  Spotify --> SpotifyData
-  Spotify --> Playlists
-  Spotify --> Genres
-  Spotify --> TopArtist
-  Spotify --> Liked
-  Google --> Email
-  Google --> GoogleCal
-  Google --> YouTube
-  Google --> Contacts
-  Google --> Gmail
-  Google --> Tasks
-  Google --> YTChannels
-  Facebook --> FBData
-  Instagram --> IGData
-
-  SpotifyData --> Profile
-  Playlists --> Profile
-  Genres --> Profile
-  TopArtist --> Profile
-  Liked --> Profile
-  GoogleCal --> Profile
-  YouTube --> Profile
-  Email --> Profile
-  Contacts --> Profile
-  Gmail --> Profile
-  Tasks --> Profile
-  YTChannels --> Profile
-  FBData --> Profile
-  IGData --> Profile
-
-  Profile --> PromptGen
-  PromptGen --> RoomGen
-  PromptGen --> NPCGen
-
-  RoomGen --> Start
-  NPCGen --> Talk
-  RoomGen --> Inspect
-
-  Start --> Move
-  Move --> RoomGen
-  Talk --> NPCGen
-  Inspect --> NPCGen
-  Log --> NPCGen
-  Stats --> UX
-  SaveLoad --> UX
-  MiniGame --> UX
-
-  Profile --> MoodDetect
-  MoodDetect --> TrackPlay
-  TrackPlay --> Cache
-
-  FBData --> Future
-  IGData --> Future
-  Future --> NPCFriends
-  Future --> WebUI
-```
-
----
-
-## Version 0.1
-
-https://github.com/user-attachments/assets/6feb4a40-a53a-40da-9f59-334e3a66992c
-
-Current Version: 0.5
----
-
-## 🚀 Installation & Running Locally
-
-### 1. Clone the repository:
+## For developers
 
 ```bash
-git clone https://github.com/bakill3/maze-of-me.git
-cd maze_of_me
-
-### 2. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-### 3. Configure OAuth Credentials
-Create a .env file in the root directory with:
-```bash
-SPOTIFY_CLIENT_ID=your_spotify_client_id
-SPOTIFY_CLIENT_SECRET=your_spotify_secret
-GOOGLE_CLIENT_ID=your_google_client_id
-GOOGLE_CLIENT_SECRET=your_google_secret
+uv run pytest        # 192 tests, offline (walks the maze headless if Godot is found)
+uv run ruff check .
 ```
 
-### 4. Download AI Model
-To download the required language model, run download.bat inside the models folder before starting the game.
+| Tool | What it does |
+|---|---|
+| `MAZE_DEMO=1` | Play as the fictional persona in `demo/persona.json` |
+| `MAZE_AUTOTEST=<folder>` | The game plays a journey by itself and photographs every screen and scene, measures the frame rate at each quality preset, and saves sample memory cards |
+| `MAZE_DEMO=1 MAZE_SHOWCASE=<folder>` then `uv run tools/make_media.py <folder>` | Records and builds every image in this README |
+| `MAZE_QUALITY=low\|medium\|high` | Force a graphics preset |
+| `uv run tools/make_sfx.py` | Regenerates every sound effect from scratch |
+| `uv run tools/build_windows.py` | Builds a standalone Windows folder (needs Godot export templates and PyInstaller) |
 
-### 5. Run the game:
-```bash
-python cli.py
-```
+The project's design log, from the first audit to every phase since, is in [docs/dev/](docs/dev/).
 
-## 🗺️ Gameplay & AI Roadmap
-- [x] Spotify and Google OAuth & Data Collection
-- [x] YouTube Audio Preloading, Caching, and Cleanup
-- [x] Emotion-driven Room and Music Generation
-- [x] AI NPCs Powered by Local LLM, with Memory and Contacts
-- [x] Dialogue Trees & Player Emotion Feedback
-- [x] Loading Spinner for AI Responses
-- [x] Inspect & Use Room Items
-- [x] Per-Room Audio Cleanup for Performance
-- [x] NPCs Reference Contacts, Real Events, and Player Emotions
-- [x] Save & load full session, stats, and persistent NPC memory
-- [x] Gmail, Google Tasks, and YouTube channel data included in room/NPC logic
-- [x] Mini-games and dynamic item interactions
-- [ ] Facebook & Instagram Integration (planned)
-- [ ] Persistent Cross-Session NPC Memory (planned)
-- [ ] Optional Web-based GUI (planned)
+## Recognition
 
----
+- 🏆 **Praised by Meta for Developers** on Reddit
+  > *"Our only feedback here is how amazing this sounds 💙 Please keep us updated on your progress u/bakill717!"*
+- 🌍 Featured across **r/Python**, **r/MachineLearning** and **r/gamedev**, reaching **50,000+ views** in 7 days.
 
-## 🧪 Testing
+<table>
+  <tr>
+    <td><img src="docs/meta_1.jpeg" alt="Meta for Developers feedback" width="400"/></td>
+    <td><img src="docs/meta_2.jpeg" alt="Meta for Developers profile" width="400"/></td>
+  </tr>
+</table>
 
-Unit tests for all critical parsing and CLI logic.  
-To run tests:
-```bash
-pytest tests/test_parsers.py
-```
+## Credits
 
-## ⚠️ Disclaimer & Privacy
-
-**Maze of Me** places the highest priority on user privacy and data security:
-
-- All user data collected via OAuth or manual input is stored **locally** and **never shared externally**.
-- OAuth authentication tokens and sensitive data are securely handled and stored only for local use within gameplay.
-
----
-
-## 🌟 Contribution & Feedback
-
-Maze of Me is open to your ideas!
-Open an issue, fork the repo, or contact the maintainer to contribute.
----
+Fonts: Cormorant Garamond, Nunito and Caveat (SIL OFL). Voices: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Optional art packs: [0x72 Dungeon Tileset II](https://0x72.itch.io/dungeontileset-ii) and [Kenney's 1-Bit Pack](https://kenney.nl/assets/1-bit-pack) (CC0). Everything else, including the art style, the shaders and every sound effect, is made in code. The full list is in [CREDITS.md](CREDITS.md).
 
 ## License
 
@@ -310,5 +207,4 @@ For full terms, refer to the [LICENSE](./LICENSE) file.
 
 ---
 
-🎭 *Dive deeper into the labyrinth of your mind. Your journey within Maze of Me awaits.*
-
+<p align="center"><i>Dive deeper into the labyrinth of your mind. Your journey within Maze of Me awaits.</i></p>
