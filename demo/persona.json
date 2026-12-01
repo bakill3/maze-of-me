@@ -1,0 +1,87 @@
+{
+  "_about": "A fictional person, invented for demo mode (MAZE_DEMO=1). None of this is anyone's real data. Every screenshot and GIF in the README comes from this profile.",
+  "machine": {"user": "alex", "host": "ALEX-LAPTOP"},
+  "interview": {
+    "answers": {
+      "days": "Work, then games until late",
+      "miss": "My brother",
+      "avoid": "Calling my mom back"
+    },
+    "at": "2099-01-01T00:00:00+00:00"
+  },
+  "google": {
+    "profile": {"name": "Alex Rivera", "given_name": "Alex"},
+    "calendar_events": [
+      {"summary": "Dinner with Sam", "start": "2099-01-05T20:00:00Z"},
+      {"summary": "Portfolio review", "start": "2099-01-09T10:00:00Z"}
+    ],
+    "calendar_past": [
+      {"summary": "Climbing gym", "start": "2098-12-20T19:00:00Z"},
+      {"summary": "Mia's housewarming", "start": "2098-12-27T21:00:00Z"}
+    ],
+    "liked_videos": [
+      {"title": "I tried to build a game in 48 hours", "channel": "Dev Diaries"},
+      {"title": "The loneliest lighthouse in the world", "channel": "Far Places"}
+    ],
+    "youtube_channels": ["Dev Diaries", "Far Places", "Night Owl Radio", "Pixel Archive"],
+    "contacts": [
+      {"name": "Sam Ortega"}, {"name": "Mia Chen"}, {"name": "Jordan Blake"}, {"name": "Priya Nair"},
+      {"name": "Leo Duarte"}, {"name": "Nora Weiss"}, {"name": "Theo Marsh"}, {"name": "Ines Rocha"},
+      {"name": "Kai Tanaka"}, {"name": "Rosa Lima"}, {"name": "Ben Adler"}, {"name": "Lucy Hart"}
+    ],
+    "tasks": ["Learn to play the piano song", "Fix the bike"]
+  },
+  "spotify": {
+    "top_tracks": [
+      {"id": "d01", "name": "Motion Sickness", "artists": ["Phoebe Bridgers"]},
+      {"id": "d02", "name": "Midnight City", "artists": ["M83"]},
+      {"id": "d03", "name": "Holocene", "artists": ["Bon Iver"]},
+      {"id": "d04", "name": "Breathe Me", "artists": ["Sia"]},
+      {"id": "d05", "name": "Intro", "artists": ["The xx"]},
+      {"id": "d06", "name": "Teardrop", "artists": ["Massive Attack"]},
+      {"id": "d07", "name": "Space Song", "artists": ["Beach House"]},
+      {"id": "d08", "name": "Re: Stacks", "artists": ["Bon Iver"]}
+    ],
+    "top_tracks_short": [
+      {"id": "d02", "name": "Midnight City", "artists": ["M83"]},
+      {"id": "d07", "name": "Space Song", "artists": ["Beach House"]},
+      {"id": "d05", "name": "Intro", "artists": ["The xx"]},
+      {"id": "d06", "name": "Teardrop", "artists": ["Massive Attack"]},
+      {"id": "d01", "name": "Motion Sickness", "artists": ["Phoebe Bridgers"]}
+    ],
+    "top_artists": ["M83", "Beach House", "The xx", "Bon Iver"],
+    "top_artists_short": ["M83", "Beach House", "The xx", "Massive Attack"],
+    "top_artists_long": ["Bon Iver", "Sia", "M83", "Phoebe Bridgers", "The xx"],
+    "genres": ["indie", "dream pop", "electronic"],
+    "playlists": ["3am drives", "songs for the train", "do not shuffle"],
+    "liked_tracks": ["Holocene", "Space Song", "Teardrop"],
+    "recent_tracks": ["M83 - Midnight City", "M83 - Midnight City", "M83 - Midnight City", "M83 - Midnight City",
+                      "Beach House - Space Song", "The xx - Intro", "Sia - Breathe Me"],
+    "recent_hours": [1, 2, 2, 3, 23, 0, 14],
+    "track_moods": {"d01": "sad", "d02": "happy", "d03": "sad", "d04": "sad", "d05": "neutral",
+                    "d06": "angry", "d07": "neutral", "d08": "sad"}
+  },
+  "browser": {
+    "top_sites": [
+      {"domain": "github.com", "visits": 812}, {"domain": "reddit.com", "visits": 604},
+      {"domain": "youtube.com", "visits": 590}, {"domain": "steamcommunity.com", "visits": 233}
+    ],
+    "youtube_watched": [
+      {"title": "The loneliest lighthouse in the world", "count": 4},
+      {"title": "I tried to build a game in 48 hours", "count": 3}
+    ],
+    "searches": ["how long does it take to learn piano", "best climbing shoes beginner", "rent a lighthouse",
+                 "how to say sorry without saying sorry", "is it normal to miss your hometown"],
+    "night_searches": ["can you hear the sea from space", "how to fall asleep fast", "rent a lighthouse"],
+    "night_share": 0.41,
+    "busiest_hour": 2,
+    "total_visits": 3120
+  },
+  "games": {
+    "games": [
+      {"name": "Hollow Knight", "hours": 412.0, "last_played": "2098-12-30"},
+      {"name": "Stardew Valley", "hours": 188.5, "last_played": "2098-11-02"},
+      {"name": "Celeste", "hours": 64.0, "last_played": "2098-08-14"}
+    ]
+  }
+}
