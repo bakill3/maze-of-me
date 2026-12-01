@@ -18,6 +18,7 @@ Maze of Me has sparked strong community interest:
   > *"Our only feedback here is how amazing this sounds 💙 Please keep us updated on your progress u/bakill717!"*  
 
 - 🌍 Featured across multiple Reddit communities, including **r/Python**, **r/MachineLearning**, **r/gamedev** reaching over **50,000+ views** in 7 days.
+- https://www.reddit.com/r/learnmachinelearning/comments/1m9yl2p/built_a_cli_game_that_uses_your_googlespotify/
 
 <table>
   <tr>
